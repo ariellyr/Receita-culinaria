@@ -1,0 +1,113 @@
+th,
+td {
+  border: 1px solid rgb(160 160 160);
+  padding: 8px 10px;
+}
+
+th[scope="col"] {
+  background-color: #F0E1E1;
+  color: #AF757A;
+
+}
+
+
+
+td {
+  text-align: center;
+}
+
+
+h2{
+   font-family: Katibeh;
+}
+
+
+
+table {
+  border-collapse: collapse;
+  border: 2px solid rgb(140 140 140);
+  font-family: sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  background-color: white;
+}
+.receita{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-top: 30px;
+}
+
+.title{
+    font-size:60px;
+
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #AF757A;
+    font-family:  Delius;
+}
+.subt{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size:40px;
+    color: #AF757A;
+}
+.cc{
+    margin-top: 20px;
+    width: 614px;
+    height: 163px;
+}
+.uu{
+    margin-top: 20px;
+    width: 400px;
+    height: 80px;
+}
+.preparo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+body{
+    background-color: #667E9A;
+   
+}
+.mais{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+q{
+    color: #AF757A;
+}
+article p{
+    color: #F0E1E1;
+}
+p{
+    color: #F0E1E1;
+}
+h1{
+    color: #AF757A;
+}
+.final{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 700px;
+}
+
+table, th{
+
+    justify-content: center;
+    align-items: center;
+}
+.mm{
+    width: 618px;
+}
